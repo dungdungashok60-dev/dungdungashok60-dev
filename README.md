@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**dungdungashok60-dev/dungdungashok60-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 About Me
+- Aspiring Software Developer
+- Learning Python, Git and GitHub
+- Interested in programming and technology
 
-Here are some ideas to get you started:
+## 🛠️ Technical Skills
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 My Projects
+- [Python Calculator](https://github.com/dungdungashok60-dev/My-First-Project)
+
+## 📚 Currently Learning
+- Advanced Python
+- Web Development
+- Data Structures and Algorithms
+
+## 🎯 My Goal
+Become a skilled software developer.
+
+---
+**Learn. Build. Improve. Repeat.**
